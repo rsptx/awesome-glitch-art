@@ -35,6 +35,7 @@ A curated list about glitch art!
 *   [MOSH - Chrome Experiment](https://www.chromeexperiments.com/experiment/mosh)
 *   [VHSFilter](https://vhsfilter.com/) - Free browser tool for VHS and glitch effects on photos and short clips; scanlines, tracking noise, color bleed, no signup.
 *   [DitherEffect](https://dithereffect.com/) - Free browser tool for dithering, glitch and VHS looks on photos, video, GIFs and live camera; local processing, no signup.
+*   [tinkervid](https://tinkervid.com/tools/effects) - Free browser tool for glitch, VHS, dither, ASCII and pixel effects on video; renders locally with WebCodecs, no upload or signup.
 
 ## Command Line Tools
 
